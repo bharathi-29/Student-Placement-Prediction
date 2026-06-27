@@ -1,0 +1,4 @@
+# Model artifacts directory
+# Files generated here by running: python src/train.py
+# - placement_model.pkl  : Best trained classifier
+# - scaler.pkl           : Fitted StandardScaler
